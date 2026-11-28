@@ -1,0 +1,14 @@
+
+Lab Reflection:
+
+1. Approach:
+Used the numpy module. Took n readings from the user in a loop and converted the list into a
+NumPy array with np.array(). Printed its ndim, shape, size and dtype, and made a baseline array
+using np.zeros(n).
+
+2. Errors Faced:
+No errors faced.
+
+3. Output:
+The program showed the readings array with ndim 1, shape, size and dtype float64. The
+baseline showed all zeros. After adding and multiplying, every reading was updated correctly.
