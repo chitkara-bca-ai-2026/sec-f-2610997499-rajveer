@@ -1,0 +1,10 @@
+Lab Reflection:
+
+1. Approach:
+Used the numpy module. Created 16 pixel values with np.arange(10, 170, 10) and reshaped them into a 4x4 array. Accessed pixels by indexing, extracted a column by slicing, copied the top-left 2x2 region with .copy(), and used reshape(2, 8), .T and flatten().
+
+2. Errors Faced:
+No errors faced.
+
+3. Output:
+The program showed the grid with shape (4, 4) and ndim 2. The top-left pixel was 10 and the bottom-right was 160. Row 1, column 2 gave 70 and column 1 gave [20 60 100 140]. Adding 25 to the crop gave [[35 45] [75 85]] while the original stayed unchanged.

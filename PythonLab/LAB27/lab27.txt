@@ -1,0 +1,10 @@
+Lab Reflection:
+
+1. Approach:
+Used the numpy module. Stored the values in a list and converted it into a NumPy array with np.array(). Calculated the sum, mean, minimum, maximum, variance and standard deviation, checked the variation with if-else, and used data[data > mean] to filter values above the mean.
+
+2. Errors Faced:
+No errors faced.
+
+3. Output:
+For 60, 70, 80, 90 and 100, the sum was 400.00 and the mean was 80.00. The variance was 200.00 and the standard deviation was 14.14, so it reported high variation. The values above the mean were [90. 100.], count 2.
