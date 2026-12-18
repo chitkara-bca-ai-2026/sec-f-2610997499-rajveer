@@ -1,0 +1,12 @@
+Approach:
+Used the pandas module.
+Loaded sales_data.csv with pd.read_csv() and showed the records, shape and first 5 rows.
+Filtered transactions by minimum amount, then by city and amount together using &.
+
+Errors Faced:
+No errors faced.
+
+Output:
+The dataset shape was (8, 5).
+For a minimum amount of 1500, 5 records matched.
+For the city Delhi with a minimum amount of 1500, 2 records matched.
