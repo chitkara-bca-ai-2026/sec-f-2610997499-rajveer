@@ -1,0 +1,12 @@
+Approach:
+Used the pandas module.
+Loaded campus_sales.csv with pd.read_csv() and displayed the dataset.
+Calculated the mean, maximum and minimum of Units_Sold and Revenue using mean(), max() and min().
+
+Errors Faced:
+No errors faced.
+
+Output:
+For Units_Sold, the mean was 132.5, the maximum 185 and the minimum 90.
+For Revenue, the mean was 43750, the maximum 61000 and the minimum 30000.
+On selecting Revenue, the highest record was Apr, Delhi (61000) and the lowest was Jan, Pune (30000).
